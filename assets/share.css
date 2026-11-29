@@ -16,3 +16,19 @@
 @media(max-width:560px){.shareBar{gap:5px;padding:7px;border-radius:12px;margin-top:9px}.shareAction{flex:1 1 0%;width:0;min-width:0;max-width:none;min-height:39px;padding:7px 2px;font-size:clamp(9px,2.55vw,10.5px);letter-spacing:-.035em;white-space:nowrap}}
 @media(max-width:340px){.shareBar{gap:3px;padding:5px}.shareAction{font-size:8.5px;padding:6px 1px}}
 @media(prefers-reduced-motion:reduce){.shareAction,.shareToast{transition:none}}
+
+/* Shared language-selector sizing and header-control spacing across all sections */
+.lang{
+  box-sizing:border-box;
+  min-height:38px;
+  max-width:100%;
+  padding:8px 12px!important;
+  border:1px solid #d8b66e88!important;
+  border-radius:8px!important;
+  background:#0b1830!important;
+  color:#fff!important;
+  font:600 13px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif!important;
+  cursor:pointer;
+}
+.lang option{background:#0b1830;color:#fff}
+.navActions,.actions,.nav-actions{gap:10px}
