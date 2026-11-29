@@ -1,18 +1,18 @@
-/* Premium, accessible social sharing controls */
-.shareBar{display:flex;flex-flow:row nowrap;align-items:stretch;gap:8px;width:100%;margin:14px 0 6px;padding:9px;border:1px solid #d8b66e66;border-radius:14px;background:linear-gradient(110deg,#08162d 0%,#142d4d 100%);direction:ltr;overflow:visible;box-shadow:0 7px 20px #07172b20}
-.shareAction{appearance:none;-webkit-appearance:none;display:inline-flex;flex:1 1 0;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:42px;padding:9px 10px;border:1px solid transparent;border-radius:10px;color:#fff;font:700 12px/1.15 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;text-align:center;white-space:nowrap;cursor:pointer;box-shadow:0 3px 8px #0002;transition:filter .15s ease,transform .15s ease,box-shadow .15s ease,background-color .15s ease}
+/* Premium, compact and overflow-safe social sharing controls */
+.shareBar{box-sizing:border-box;display:flex;flex-flow:row nowrap;align-items:stretch;gap:7px;width:100%;max-width:100%;min-width:0;margin:14px 0 6px;padding:9px;border:1px solid #d8b66e66;border-radius:14px;background:linear-gradient(110deg,#08162d 0%,#142d4d 100%);direction:ltr;overflow:hidden;box-shadow:0 7px 20px #07172b20}
+.shareAction{box-sizing:border-box;appearance:none;-webkit-appearance:none;display:flex;flex:1 1 0%;align-items:center;justify-content:center;min-width:0;max-width:100%;min-height:42px;padding:8px 5px;border:1px solid transparent;border-radius:10px;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:12px;font-weight:700;line-height:1.15;text-decoration:none;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;box-shadow:0 3px 8px #0002;transition:filter .15s ease,transform .15s ease,box-shadow .15s ease,background-color .15s ease}
 .shareAction.facebook{background:#1877f2;border-color:#4b95ff}
 .shareAction.whatsapp{background:#18a957;border-color:#55d889}
 .shareAction.xshare{background:#111;border-color:#555}
 .shareAction.copy{background:linear-gradient(135deg,#f2d48a,#d8ad52);border-color:#ffe3a5;color:#10203a}
 .shareAction:hover{filter:brightness(1.12);box-shadow:0 5px 13px #0003;transform:translateY(-1px)}
 .shareAction:active{filter:brightness(.78) saturate(1.25);transform:translateY(1px) scale(.97);box-shadow:inset 0 2px 5px #0004}
-.shareAction:focus-visible{outline:3px solid #f5d98e;outline-offset:3px}
+.shareAction:focus-visible{outline:3px solid #f5d98e;outline-offset:2px}
 .shareToast{position:fixed;z-index:9999;left:50%;bottom:24px;transform:translate(-50%,12px);max-width:min(90vw,420px);padding:11px 16px;border:1px solid #d8b66e;border-radius:10px;background:#0b1830;color:#fff;box-shadow:0 10px 30px #07112135;font:600 13px/1.45 system-ui,-apple-system,sans-serif;text-align:center;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility .18s ease}
 .shareToast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .image-fallback{display:grid!important;place-items:center;min-height:180px;background:linear-gradient(135deg,#0b1830,#142b4a 65%,#d8b66e)!important;overflow:hidden}
 .image-fallback img{display:none!important}
 .rtl .shareBar{direction:ltr}
-@media(max-width:560px){.shareBar{gap:5px;padding:7px;border-radius:12px;margin-top:9px}.shareAction{flex:1 1 0;min-width:0;min-height:39px;padding:7px 3px;gap:3px;font-size:clamp(9px,2.8vw,11px);letter-spacing:-.025em;white-space:nowrap}}
-@media(max-width:340px){.shareBar{gap:3px;padding:5px}.shareAction{font-size:9px;padding:6px 2px}}
+@media(max-width:560px){.shareBar{gap:5px;padding:7px;border-radius:12px;margin-top:9px}.shareAction{flex:1 1 0%;width:0;min-width:0;max-width:none;min-height:39px;padding:7px 2px;font-size:clamp(9px,2.55vw,10.5px);letter-spacing:-.035em;white-space:nowrap}}
+@media(max-width:340px){.shareBar{gap:3px;padding:5px}.shareAction{font-size:8.5px;padding:6px 1px}}
 @media(prefers-reduced-motion:reduce){.shareAction,.shareToast{transition:none}}
