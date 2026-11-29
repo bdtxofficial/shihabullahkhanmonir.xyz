@@ -396,6 +396,46 @@ html[lang="en"] .heroName{white-space:nowrap;font-size:clamp(30px,4.4vw,58px);le
 .home-article-item{display:flex;flex-direction:column;min-width:0}.home-article-item>.share-tools{margin-top:0}
 
 .article-card>.share-tools{grid-column:1/-1;min-width:0}
+
+/* Requested mobile hero spacing and centered profile photo refinement */
+@media(max-width:560px){
+  .heroGrid{
+    grid-template-columns:minmax(0,1fr)!important;
+    align-items:start!important;
+    gap:4px!important;
+    padding-top:12px!important;
+    padding-bottom:8px!important;
+  }
+  .heroGrid>div:first-child{
+    min-height:0!important;
+    height:auto!important;
+  }
+  .heroIdentity{
+    min-height:0!important;
+    padding:0!important;
+    margin:0!important;
+    transform:none!important;
+  }
+  .heroMission{margin-bottom:5px!important}
+  .heroName{margin-top:0!important;margin-bottom:7px!important}
+  .heroRoles{margin-bottom:0!important}
+  .heroActions{margin-top:6px!important;margin-bottom:0!important}
+  .heroGrid>.photo{
+    width:clamp(210px,68vw,250px)!important;
+    aspect-ratio:4/5!important;
+    height:auto!important;
+    justify-self:center!important;
+    align-self:center!important;
+    margin:2px auto 6px!important;
+    position:relative!important;
+    z-index:2!important;
+  }
+  .hero:before{
+    bottom:0!important;
+    height:7px!important;
+  }
+}
+
 </style>
 <meta property="og:image" content="https://i.ibb.co.com/jk6SGzb1/1bab89fd2b944e85a7464611a137924f-1.webp"><meta property="og:image:alt" content="Shihab-Ullah Khan Monir"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://i.ibb.co.com/jk6SGzb1/1bab89fd2b944e85a7464611a137924f-1.webp">
 
