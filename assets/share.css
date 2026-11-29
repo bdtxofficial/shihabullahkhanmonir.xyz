@@ -32,3 +32,51 @@
 }
 .lang option{background:#0b1830;color:#fff}
 .navActions,.actions,.nav-actions{gap:10px}
+
+/* Consistent spacing and touch-friendly navigation controls on every section */
+.nav{column-gap:18px;row-gap:14px}
+.nav-actions{
+  display:flex;
+  flex-flow:row wrap;
+  align-items:center;
+  justify-content:flex-start;
+  column-gap:16px!important;
+  row-gap:10px;
+  min-width:0;
+}
+.navActions{column-gap:14px!important;row-gap:10px}
+.navlinks{column-gap:16px!important;row-gap:10px}
+.actions{column-gap:16px!important;row-gap:12px}
+.nav .lang{flex:0 0 auto;margin:0!important}
+.nav-actions .back,.actions .back,.navlinks>a{flex:0 0 auto;max-width:100%}
+.lang,select#lang,select#language{
+  flex:0 0 auto;
+  min-width:112px;
+  min-height:40px;
+  margin:0!important;
+  direction:ltr;
+  text-align:left;
+}
+a.back,.page-back-home,.page-back-previous,.page-backbar a,.page-backbar button{
+  box-sizing:border-box;
+  min-height:40px;
+  max-width:100%;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.page-backbar{column-gap:12px!important;row-gap:10px!important}
+a.back:focus-visible,.page-back-home:focus-visible,.page-back-previous:focus-visible,
+.page-backbar a:focus-visible,.page-backbar button:focus-visible,.lang:focus-visible{
+  outline:3px solid #d8b66e;
+  outline-offset:3px;
+}
+@media(max-width:560px){
+  .nav{row-gap:12px}
+  .nav-actions{width:100%;column-gap:14px!important;row-gap:10px}
+  .navlinks{width:100%;column-gap:12px!important;row-gap:10px}
+  .actions{column-gap:12px!important;row-gap:10px}
+}
