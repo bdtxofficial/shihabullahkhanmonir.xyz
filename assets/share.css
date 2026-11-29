@@ -9,5 +9,5 @@
 .image-fallback{display:grid!important;place-items:center;min-height:180px;background:linear-gradient(135deg,#0b1830,#142b4a 65%,#d8b66e)!important;overflow:hidden}
 .image-fallback img{display:none!important}
 .rtl .shareBar{direction:ltr}
-@media(max-width:560px){.shareBar{gap:5px;padding:7px;margin-top:9px}.shareAction{min-height:33px;padding:6px 4px;font-size:10px;letter-spacing:-.02em}}
+@media(max-width:560px){.shareBar{gap:6px;padding:8px;margin-top:9px;flex-wrap:wrap}.shareAction{flex:1 1 calc(50% - 6px);min-width:0;min-height:38px;padding:8px 6px;font-size:11px;white-space:normal;text-align:center;line-height:1.25}}.shareAction{min-height:33px;padding:6px 4px;font-size:10px;letter-spacing:-.02em}}
 @media(prefers-reduced-motion:reduce){.shareAction,.shareToast{transition:none}}
