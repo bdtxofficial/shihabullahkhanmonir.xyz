@@ -1,8 +1,8 @@
 /* Premium, compact and overflow-safe social sharing controls */
 .shareBar{box-sizing:border-box;display:flex;flex-flow:row nowrap;align-items:stretch;gap:7px;width:100%;max-width:100%;min-width:0;margin:14px 0 6px;padding:9px;border:1px solid #d8b66e66;border-radius:14px;background:linear-gradient(110deg,#08162d 0%,#142d4d 100%);direction:ltr;overflow:hidden;box-shadow:0 7px 20px #07172b20}
 .shareAction{box-sizing:border-box;appearance:none;-webkit-appearance:none;display:flex;flex:1 1 0%;align-items:center;justify-content:center;min-width:0;max-width:100%;min-height:42px;padding:8px 5px;border:1px solid transparent;border-radius:10px;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:12px;font-weight:700;line-height:1.15;text-decoration:none;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;box-shadow:0 3px 8px #0002;transition:filter .15s ease,transform .15s ease,box-shadow .15s ease,background-color .15s ease}
-.shareAction.facebook{background:#1877f2;border-color:#4b95ff}
-.shareAction.whatsapp{background:#18a957;border-color:#55d889}
+.shareAction.facebook{background:#0B4FA8;border-color:#0B4FA8;color:#fff}
+.shareAction.whatsapp{background:#087A3A;border-color:#087A3A;color:#fff}
 .shareAction.xshare{background:#111;border-color:#555}
 .shareAction.copy{background:linear-gradient(135deg,#f2d48a,#d8ad52);border-color:#ffe3a5;color:#10203a}
 .shareAction:hover{filter:brightness(1.12);box-shadow:0 5px 13px #0003;transform:translateY(-1px)}
